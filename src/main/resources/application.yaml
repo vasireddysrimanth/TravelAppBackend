@@ -21,7 +21,7 @@ storage:
   driverClassName: com.mysql.cj.jdbc.Driver
   jdbcURL: jdbc:mysql://localhost:3306/trevnor?useSSL=false&serverTimezone=UTC&allowPublicKeyRetrieval=true
   username: root
-  password: root1234
+  password: 12341234
   maximumPoolSize: 10
 
 jwt:
